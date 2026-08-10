@@ -1,0 +1,1726 @@
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.100:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:calculs:No servers found in database
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.100:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:calculs:No servers found in database
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 923-160-871
+WARNING:calculs:No servers found in database
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:27:40] "[33mGET /api/last_status/1 HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:27:50] "[33mGET /api/last_status/1 HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:27:52] "[33mGET /monitoring/1 HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:27:56] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:27:56] "GET /static/css/main.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:01] "[32mGET /login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:04] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:05] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:09] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:10] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.100:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:calculs:No servers found in database
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 923-160-871
+WARNING:calculs:No servers found in database
+INFO:__main__: l'utilisateur user est deconnecté
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:31] "[32mGET /logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:31] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:31] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:__main__:admin est connécté
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:39] "[32mPOST /login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:39] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:40] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:__main__: l'adresse 192.168.238.129 a été ajouté.
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:45] "[32mPOST / HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:45] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:45] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:les informations du 192.168.238.129 ont été récuperer vec succée
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:49] "GET /monitoring/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:49] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:50] "GET /api/status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:53] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:56] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:28:59] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:02] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:05] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:09] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:11] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:15] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:17] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:21] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:23] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:27] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:29] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:33] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:35] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:39] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:41] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:44] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:les informations du 192.168.238.129 ont été récuperer vec succée
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:45] "GET /monitoring/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:45] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:45] "GET /api/status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:48] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:51] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:54] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:29:57] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:00] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:03] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:06] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.11.100:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+INFO:calculs:Started status monitor for server 192.168.238.129
+INFO:calculs:All 1 server monitors started
+INFO:__main__:Server monitoring started
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 28.0%, RAM: 54.71%
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 923-160-871
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:20] "[35m[1mGET /api/last_status/1 HTTP/1.1[0m" 500 -
+INFO:calculs:Started status monitor for server 192.168.238.129
+INFO:calculs:All 1 server monitors started
+INFO:__main__:Server monitoring started
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:21] "[35m[1mGET /api/last_status/1 HTTP/1.1[0m" 500 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 28.0%, RAM: 54.71%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:25] "[35m[1mGET /api/last_status/1 HTTP/1.1[0m" 500 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 27.0%, RAM: 54.49%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 27.0%, RAM: 54.49%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:27] "[35m[1mGET /api/last_status/1 HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:31] "[35m[1mGET /api/last_status/1 HTTP/1.1[0m" 500 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 26.25%, RAM: 54.81%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 26.25%, RAM: 54.81%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:33] "[35m[1mGET /api/last_status/1 HTTP/1.1[0m" 500 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 25.25%, RAM: 54.74%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:37] "[35m[1mGET /api/last_status/1 HTTP/1.1[0m" 500 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 23.5%, RAM: 54.74%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:39] "[35m[1mGET /api/last_status/1 HTTP/1.1[0m" 500 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 23.5%, RAM: 55.19%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:43] "[35m[1mGET /api/last_status/1 HTTP/1.1[0m" 500 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 22.0%, RAM: 55.19%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:45] "[35m[1mGET /api/last_status/1 HTTP/1.1[0m" 500 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 22.0%, RAM: 55.24%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:49] "[35m[1mGET /api/last_status/1 HTTP/1.1[0m" 500 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 22.25%, RAM: 55.24%
+INFO:werkzeug: * Detected change in 'c:\\Users\\Asus\\Desktop\\big final - Copy\\app.py', reloading
+INFO:calculs:All server monitors stopped
+INFO:__main__:Server monitoring stopped
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 923-160-871
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:52] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:Started status monitor for server 192.168.238.129
+INFO:calculs:All 1 server monitors started
+INFO:__main__:Server monitoring started
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 21.5%, RAM: 54.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 21.5%, RAM: 54.63%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:54] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:30:57] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 22.0%, RAM: 55.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 22.0%, RAM: 55.13%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:00] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:03] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 26.5%, RAM: 55.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 26.5%, RAM: 55.31%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:06] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:09] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 27.75%, RAM: 54.71%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 27.75%, RAM: 54.71%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:12] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:15] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 30.0%, RAM: 52.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 30.0%, RAM: 52.07%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:18] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 33.5%, RAM: 54.05%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:22] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 33.5%, RAM: 54.05%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:24] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 37.5%, RAM: 52.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 37.5%, RAM: 52.23%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:28] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:30] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 41.0%, RAM: 54.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 41.0%, RAM: 54.37%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:34] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:36] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 44.75%, RAM: 54.54%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 44.75%, RAM: 54.54%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:40] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:42] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 45.5%, RAM: 54.87%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 45.5%, RAM: 54.87%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:46] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:48] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 44.5%, RAM: 54.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 44.5%, RAM: 54.83%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:52] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:54] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 43.25%, RAM: 55.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 43.25%, RAM: 55.25%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:31:58] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:32:00] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 39.0%, RAM: 55.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 39.0%, RAM: 55.04%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:32:04] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:32:06] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 38.5%, RAM: 55.43%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 38.5%, RAM: 55.43%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:32:10] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 37.0%, RAM: 55.38%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 37.0%, RAM: 55.38%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:32:13] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:32:15] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.0%, RAM: 53.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.0%, RAM: 53.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 34.5%, RAM: 51.61%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 34.5%, RAM: 51.61%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 34.5%, RAM: 53.35%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 34.5%, RAM: 53.35%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.75%, RAM: 52.4%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.75%, RAM: 52.4%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:32:40] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 38.5%, RAM: 54.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 38.5%, RAM: 54.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 42.75%, RAM: 54.95%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 42.75%, RAM: 54.95%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 42.75%, RAM: 54.95%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 42.75%, RAM: 54.95%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 43.5%, RAM: 55.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 43.5%, RAM: 55.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 43.5%, RAM: 55.2%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 43.5%, RAM: 55.2%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 42.0%, RAM: 55.56%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 42.0%, RAM: 55.56%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 40.0%, RAM: 55.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 40.0%, RAM: 55.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 37.25%, RAM: 55.85%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 37.25%, RAM: 55.85%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:23] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:24] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 34.0%, RAM: 55.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 34.0%, RAM: 55.73%
+INFO:calculs:les informations du 192.168.238.129 ont été récuperer vec succée
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:26] "GET /monitoring/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:27] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:27] "GET /api/status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:30] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 33.75%, RAM: 52.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 33.75%, RAM: 52.99%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:33] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:36] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 33.75%, RAM: 51.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 33.75%, RAM: 51.98%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:39] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:__main__: l'utilisateur admin est deconnecté
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:41] "[32mGET /logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:41] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:41] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 29.25%, RAM: 51.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 29.25%, RAM: 51.88%
+ERROR:__main__:ereur de connexion identifiants incorrects
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:47] "POST /login HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 33.0%, RAM: 53.85%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 33.0%, RAM: 53.85%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:33:48] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.0%, RAM: 53.9%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.0%, RAM: 53.9%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 41.0%, RAM: 55.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 41.0%, RAM: 55.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 41.5%, RAM: 54.94%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 41.5%, RAM: 54.94%
+INFO:__main__:admin est connécté
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:34:08] "[32mPOST /login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:34:08] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:34:09] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 42.0%, RAM: 55.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 42.0%, RAM: 55.29%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:34:11] "GET /manage HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:34:11] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 42.0%, RAM: 55.34%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 42.0%, RAM: 55.34%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:34:18] "GET /add_user HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:34:18] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 41.75%, RAM: 55.7%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 41.75%, RAM: 55.7%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 38.75%, RAM: 55.6%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 38.75%, RAM: 55.6%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.25%, RAM: 55.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.25%, RAM: 55.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 38.0%, RAM: 54.85%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 38.0%, RAM: 54.85%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 33.75%, RAM: 52.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 33.75%, RAM: 52.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 32.0%, RAM: 54.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 32.0%, RAM: 54.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 34.5%, RAM: 53.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 34.5%, RAM: 53.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 35.25%, RAM: 54.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 35.25%, RAM: 54.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 39.0%, RAM: 54.4%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 39.0%, RAM: 54.4%
+INFO:__main__:l'utilisateur <Users 2> a été ajouté par admin
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:11] "[32mPOST /add_user HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:11] "GET /manage HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 40.25%, RAM: 54.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 40.25%, RAM: 54.69%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:11] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 40.0%, RAM: 55.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 40.0%, RAM: 55.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 40.0%, RAM: 55.68%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 40.0%, RAM: 55.68%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 39.5%, RAM: 55.61%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 39.5%, RAM: 55.61%
+INFO:__main__: l'utilisateur admin est deconnecté
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:32] "[32mGET /logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:32] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:32] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 38.5%, RAM: 56.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 38.5%, RAM: 56.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 35.75%, RAM: 55.77%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 35.75%, RAM: 55.77%
+INFO:__main__:user est connécté
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:41] "[32mPOST /login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:41] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:41] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.0%, RAM: 54.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.0%, RAM: 54.69%
+INFO:calculs:les informations du 192.168.238.129 ont été récuperer vec succée
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:45] "GET /monitoring/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:45] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:46] "GET /api/status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:48] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 32.75%, RAM: 52.49%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 32.75%, RAM: 52.49%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:52] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:54] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.75%, RAM: 53.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.75%, RAM: 53.37%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:35:58] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:00] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.25%, RAM: 52.81%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.25%, RAM: 52.81%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:04] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:06] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.5%, RAM: 53.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 36.5%, RAM: 53.18%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:10] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:12] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 35.5%, RAM: 52.95%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 35.5%, RAM: 52.95%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:16] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 35.0%, RAM: 52.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 35.0%, RAM: 52.46%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:18] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:22] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 33.75%, RAM: 52.51%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 33.75%, RAM: 52.51%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:24] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:28] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 32.5%, RAM: 53.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 32.5%, RAM: 53.23%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:30] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:34] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 32.0%, RAM: 52.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 32.0%, RAM: 52.99%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:36] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:40] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 28.25%, RAM: 52.77%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 28.25%, RAM: 52.77%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:42] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 27.25%, RAM: 53.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 27.25%, RAM: 53.09%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:46] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:48] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 22.0%, RAM: 52.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 22.0%, RAM: 52.88%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:52] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:54] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.13%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:36:58] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:00] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 52.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 52.98%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:04] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:06] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 53.24%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 53.24%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:10] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:12] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 52.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 52.93%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:16] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:18] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 53.11%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 53.11%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:22] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 53.06%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 53.06%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:24] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:28] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 53.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 53.21%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:30] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:34] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 52.12%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 52.12%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:36] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:40] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 52.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 52.73%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:42] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:46] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 52.34%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 52.34%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:48] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:52] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 52.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 52.92%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:54] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.11%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.11%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:37:58] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:00] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.75%, RAM: 52.87%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.75%, RAM: 52.87%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:04] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.75%, RAM: 53.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.75%, RAM: 53.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.5%, RAM: 53.06%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.5%, RAM: 53.06%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:15] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:16] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:18] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.5%, RAM: 53.17%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.5%, RAM: 53.17%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:22] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:24] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.5%, RAM: 52.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.5%, RAM: 52.92%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:28] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:30] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.21%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:34] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:36] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 53.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 53.09%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:40] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.17%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.17%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:42] "GET /api/last_status/1 HTTP/1.1" 200 -
+INFO:__main__: l'utilisateur user est deconnecté
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:46] "[32mGET /logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:47] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:47] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 53.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 53.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 52.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 52.66%
+INFO:__main__:admin est connécté
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:55] "[32mPOST /login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:55] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:38:56] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 52.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 52.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 52.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 52.36%
+INFO:__main__: l'adresse 192.168.11.110 a été ajouté.
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:05] "[32mPOST / HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:05] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:05] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.1%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.1%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 52.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 52.92%
+INFO:__main__:l'appareil 192.168.11.110 a été supprimé
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:21] "[32mGET /delete_ip/2 HTTP/1.1[0m" 302 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.08%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:21] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:21] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 52.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 52.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.19%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.19%
+INFO:__main__: l'adresse 192.168.11.112 a été ajouté.
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:33] "[32mPOST / HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:34] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:34] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.06%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.06%
+INFO:__main__: l'adresse 192.168.11.110 a été ajouté.
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:41] "[32mPOST / HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:41] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:41] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.21%
+INFO:__main__:l'appareil 192.168.238.129 a été verifié par admin 
+INFO:__main__:l'appareil 192.168.238.129 a été evalué par admin 
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:52] "[32mPOST /daily/1 HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:52] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:53] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:__main__:l'appareil 192.168.238.129 a été verifié par admin 
+INFO:__main__:l'appareil 192.168.238.129 a été evalué par admin 
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:54] "[32mPOST /daily/1 HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:54] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:39:54] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 53.24%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 53.24%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 53.43%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 53.43%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 52.48%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 52.48%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 52.77%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 52.77%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 52.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 52.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.28%
+INFO:__main__: l'utilisateur admin est deconnecté
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:40:45] "[32mGET /logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:40:45] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:40:45] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.13%
+INFO:__main__:user est connécté
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:40:51] "[32mPOST /login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:40:52] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:40:52] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.45%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.45%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 53.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 53.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 53.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 53.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.0%, RAM: 53.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.0%, RAM: 53.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 53.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 53.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 53.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 53.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 52.86%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 52.86%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 52.86%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 52.86%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 52.71%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 52.71%
+INFO:__main__: l'utilisateur user est deconnecté
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:41:44] "[32mGET /logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:41:44] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:41:44] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.4%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.4%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.51%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.51%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.5%, RAM: 53.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.5%, RAM: 53.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.0%, RAM: 53.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.0%, RAM: 53.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.3%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:42:41] "GET /login HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.46%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 21:42:41] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 52.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 52.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 52.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 52.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 52.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 52.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.62%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.62%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.52%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.52%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.65%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.65%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.5%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.5%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.5%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.5%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.71%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.71%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 53.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 53.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 53.45%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 53.45%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.01%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.01%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 52.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 52.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.52%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.52%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.5%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.5%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.65%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.65%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.51%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.51%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 53.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 53.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 53.01%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 53.01%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.14%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.14%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 53.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 53.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.75%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.75%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.9%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.9%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.89%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.89%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 53.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 53.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 53.75%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 53.75%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 52.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 52.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.17%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.17%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.1%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.1%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.79%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.79%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.79%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.79%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.5%, RAM: 53.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.5%, RAM: 53.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.86%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 53.86%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 54.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 54.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 53.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 53.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.53%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.53%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 53.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.94%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.94%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 53.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 53.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 54.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 54.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 54.27%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 54.27%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 53.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 53.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 53.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 53.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 53.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.11%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.11%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 53.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 53.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 53.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 53.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 54.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 54.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.65%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.65%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 53.74%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 53.74%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.15%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.15%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.34%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.34%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.06%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.06%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 54.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 54.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 54.03%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 54.03%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 54.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 54.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.5%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.5%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 54.17%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 54.17%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.0%, RAM: 53.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.0%, RAM: 53.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 53.5%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 53.5%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.32%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.32%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.51%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.51%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.49%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.49%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 54.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 54.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 54.65%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 54.65%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 53.64%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 53.64%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 53.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.62%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.62%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.32%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.32%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.49%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.49%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.68%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.68%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.38%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.38%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.61%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.61%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 54.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 54.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.0%, RAM: 54.35%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.0%, RAM: 54.35%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 53.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 53.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.79%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 53.79%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 54.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 54.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 54.53%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 54.53%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.71%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.71%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.82%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.82%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.82%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.82%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 54.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 54.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 54.95%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 54.95%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.95%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 53.95%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 53.81%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 53.81%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.47%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.47%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 54.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.82%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.82%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.67%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.67%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 54.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 54.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.03%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.03%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 54.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 54.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 54.24%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 54.24%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 54.1%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 54.1%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 54.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 54.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 54.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.96%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 54.96%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 54.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 54.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 54.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 54.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.64%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.64%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 54.54%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 54.54%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.14%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.14%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.2%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.2%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 55.01%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 55.01%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 55.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 55.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 54.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 54.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 54.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 54.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 54.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 54.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 54.49%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 54.49%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.19%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.19%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 54.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 55.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 55.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.32%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.32%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 54.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 54.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.1%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.1%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.38%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.38%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 55.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 55.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.12%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.12%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 55.45%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 55.45%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.11%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.11%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 55.43%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 55.43%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 55.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 55.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 54.65%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 54.65%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 54.62%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 54.62%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.45%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.45%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.2%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.2%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.47%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.47%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 55.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 55.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.52%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.52%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 55.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 55.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 54.9%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 54.9%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 54.94%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 54.94%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 54.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 54.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.35%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.35%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.64%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.64%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 55.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 55.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.67%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.67%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 54.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 54.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.11%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.11%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 54.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.64%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.64%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.47%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.47%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.64%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.64%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.61%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.61%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.55%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.55%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.61%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.61%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.45%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.45%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.56%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.56%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 55.47%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 55.47%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.0%, RAM: 55.03%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.0%, RAM: 55.03%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.0%, RAM: 55.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.0%, RAM: 55.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.74%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 54.74%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.7%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.7%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.7%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.7%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.54%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.54%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.75%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.75%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.55%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.55%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.74%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.74%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.51%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.51%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 55.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 55.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.6%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.6%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 55.74%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 55.74%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 55.01%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 55.01%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.02%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.34%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.34%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.53%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.53%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 55.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 55.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.77%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.77%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 55.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 55.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.97%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.97%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 55.6%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 55.6%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 55.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 55.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 55.81%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 55.81%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 55.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 55.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 55.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 55.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.27%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.27%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.75%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.75%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 20.5%, RAM: 55.9%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 20.5%, RAM: 55.9%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 20.5%, RAM: 55.85%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 20.5%, RAM: 55.85%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 20.5%, RAM: 56.01%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 20.5%, RAM: 56.01%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 20.5%, RAM: 55.64%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 20.5%, RAM: 55.64%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 19.75%, RAM: 56.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 19.75%, RAM: 56.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 55.89%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 55.89%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.27%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.27%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.75%, RAM: 55.12%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.75%, RAM: 55.12%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 19.75%, RAM: 55.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 19.75%, RAM: 55.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.74%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.74%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.85%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.85%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.94%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 55.94%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.97%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.97%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.09%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 56.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 56.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 55.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 55.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.06%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.06%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.19%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.19%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 55.96%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 55.96%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.27%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.27%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.4%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.4%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 55.38%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 55.38%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 55.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.2%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.2%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.13%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.4%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.4%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 56.15%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 56.15%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 56.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 56.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 55.65%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.25%, RAM: 55.65%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 55.94%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 55.94%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.21%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.33%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.56%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.56%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 56.27%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 56.27%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.45%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.45%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 56.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 56.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.4%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.4%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 55.74%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.25%, RAM: 55.74%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.56%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.56%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 55.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 55.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.67%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.67%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.59%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.56%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.56%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.37%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.56%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.56%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 56.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 56.63%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 56.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 56.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 56.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 56.39%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.46%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 55.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 56.03%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 56.03%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.87%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.87%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.53%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.53%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.42%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.55%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.55%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 56.71%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 56.71%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.79%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 55.79%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 56.17%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 56.17%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 55.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 55.78%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.69%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.48%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.48%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.68%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.68%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.91%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.41%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.75%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.75%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.58%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 56.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 56.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.62%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.62%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.73%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 56.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 56.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 55.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.11%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.11%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.6%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.6%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.6%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.6%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.99%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.86%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 56.86%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.93%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.66%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 57.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 57.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 56.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 56.84%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 56.01%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 56.01%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 56.32%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.75%, RAM: 56.32%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.94%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 55.94%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 56.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 56.72%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 56.89%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 56.89%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 57.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 57.05%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.83%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 57.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 57.07%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.86%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.86%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 56.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 56.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 56.71%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 56.71%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.77%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 56.77%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 56.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 56.22%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 56.1%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 56.1%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 56.49%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.75%, RAM: 56.49%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.82%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.82%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.14%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.14%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.92%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.8%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 57.14%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 57.14%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.9%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.9%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 57.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 57.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 57.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 57.04%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 57.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 57.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 56.89%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 56.89%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.31%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 56.38%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 56.38%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.6%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.6%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 57.19%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 57.19%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 56.98%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.17%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.17%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 57.03%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 57.03%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 57.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 57.26%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.03%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.03%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.11%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.11%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.25%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 57.1%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 57.1%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 57.32%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.5%, RAM: 57.32%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.53%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.53%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.0%, RAM: 56.34%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.0%, RAM: 56.34%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.85%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.85%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.85%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 56.85%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 57.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 57.3%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.12%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.12%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.28%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.16%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 57.38%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 57.38%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 57.19%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 16.5%, RAM: 57.19%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 57.48%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.25%, RAM: 57.48%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 57.24%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 57.24%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.75%, RAM: 56.36%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 56.75%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 56.75%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.25%, RAM: 56.88%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 57.15%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.0%, RAM: 57.15%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.43%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.43%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.35%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.75%, RAM: 57.35%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 57.52%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.25%, RAM: 57.52%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.08%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 57.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 57.44%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 57.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 18.0%, RAM: 57.23%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.49%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 17.5%, RAM: 57.49%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 57.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 15.0%, RAM: 57.29%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.0%, RAM: 57.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.0%, RAM: 57.18%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 13.75%, RAM: 56.79%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 13.75%, RAM: 56.79%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 56.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 14.5%, RAM: 56.57%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:__main__:user est connécté
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:29:54] "[32mPOST /login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:29:54] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:29:54] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:les informations du 192.168.11.110 ont été récuperer vec succée
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:27] "GET /monitoring/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:28] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:28] "GET /api/status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:31] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:35] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:37] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:41] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:43] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:47] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:49] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:53] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:55] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:30:58] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:01] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:04] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:07] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:11] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:13] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:17] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:19] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:22] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:25] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:28] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:31] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:35] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:37] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:41] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:43] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:47] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:49] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:53] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:55] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:31:58] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:01] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:04] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:07] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:10] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:13] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:16] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:19] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:22] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:25] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:28] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:31] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:34] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:38] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:40] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:44] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:46] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:50] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:52] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:56] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:32:58] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:02] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:04] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:07] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:10] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:13] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:16] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:19] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:23] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:25] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:29] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:31] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:34] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:37] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:40] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:43] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:47] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:49] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:53] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:55] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:33:59] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:01] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:05] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:07] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:11] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:13] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:17] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:19] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:23] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:25] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:29] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:31] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:35] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:37] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:41] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:43] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:47] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:49] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:53] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:55] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:34:59] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:01] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:05] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:07] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:11] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:13] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:17] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:19] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:23] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:25] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:29] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:31] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:35] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:37] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:41] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:43] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:47] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:49] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:53] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:55] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:35:59] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:01] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:05] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:07] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:11] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:13] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:17] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:19] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:23] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:26] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:29] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:31] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:35] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:37] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:41] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:43] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:47] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:49] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:calculs:\u2705 Data saved for server 192.168.238.129 - CPU: 0.0%, RAM: 0.0%
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:53] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:55] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:36:59] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:37:01] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:37:05] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:37:07] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [09/Aug/2026 22:37:11] "GET /api/last_status/3 HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'c:\\Users\\Asus\\Desktop\\big final - Copy\\receiver.py', reloading
+INFO:calculs:All server monitors stopped
+INFO:__main__:Server monitoring stopped
+INFO:werkzeug: * Restarting with stat
+INFO:calculs:All server monitors stopped
+INFO:__main__:Server monitoring stopped
