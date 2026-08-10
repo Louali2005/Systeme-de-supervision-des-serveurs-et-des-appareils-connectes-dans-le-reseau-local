@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <title>manage users</title>
+</head>
+<body>
+
+    <div class="bar">
+        <p>{{ user }}</p>
+        <a href="/logout">logout</a>
+        <a href="/" >serveurs</a>
+    </div>
+
+
+
+    <div class="users_table">
+        <table>
+            <tr>
+                <th>id</th>
+                <th>user</th>
+                <th>email</th>
+                <th>role</th>
+                <th>action</th>
+            </tr>
+
+            {% for user in users %}
+            <tr>
+                <td>{{ user.id }}</td>
+                <td>{{ user.username }}</td>
+                <td>{{ user.email }}</td>
+                <td>{{ user.role }}</td>
+                <td>
+                    <button onclick="window.location.href='/update/{{ user.id }}'">Update</button>
+                    <button onclick="window.location.href='/delete_user/{{ user.id }}'">Delete</button>
+                </td>
+            </tr>
+            {% endfor %}
+
+        </table>
+        <button onclick="window.location.href='/add_user'">add user</button>
+    </div>
+    
+</body>
+</html>

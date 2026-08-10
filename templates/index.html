@@ -1,0 +1,79 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+ 
+    <title>supervission</title>
+</head>
+<body>
+
+    <div class="bar">
+        <p>{{ user }}</p>
+        <a href="/logout">logout</a>
+        {% if role %}<a href="/manage" >users</a>{% endif %}
+    </div>
+
+
+    <div class="servers">
+
+        <h1>Supervision des apareills {{ date }}</h1>
+
+        <table >
+            <tr>
+                <th>Serveur</th>
+                <th>actions</th>
+                <th>Check</th>
+                <th>Status</th>
+            </tr>
+
+
+            {% for server in servers %}
+            <tr>
+                <td>{{ server.ip }}</td>
+
+                <td>
+                    <a href="/monitoring/{{ server.id }}">monitor</a>
+                    {% if role %}<a href="/delete_ip/{{ server.id }}" >Supprimer</a>{% endif %}
+                </td>
+
+                <td>
+                    <form method="POST" action="/daily/{{ server.id }}" style="display:inline;">
+                        <input type="checkbox" 
+                            name="check" 
+                            {% if server.today_check and server.today_check.check %}checked{% endif %}
+                            onchange="this.form.submit()">checked
+                    </form>
+                </td>
+
+                <td>
+                    <form method="POST" action="/daily/{{ server.id }}" style="display:inline;">
+                        <input type="radio" name="status" value="True" 
+                            {% if server.today_check and server.today_check.status == True %}checked{% endif %}
+                            onchange="this.form.submit()">good<br>
+                        <input type="radio" name="status" value="False"
+                            {% if server.today_check and server.today_check.status == False %}checked{% endif %}
+                            onchange="this.form.submit()">bad
+                    </form>
+                </td>
+            </tr>
+            {% endfor %}
+
+
+        </table>
+
+
+        {% if role %}
+        <form action="/" method="post" >
+            <input type="text" name="ip" id="ip">
+            <input type="submit" value="add server">
+        </form>
+        {% endif %}
+
+
+    </div>
+
+
+</body>
+</html>

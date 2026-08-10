@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Monitoring {{ server.ip }}</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+
+</head>
+<body>
+
+
+    <div class="bar">
+        <p>{{ user }}</p>
+        <a href="/logout">logout</a>
+        {% if role %}<a href="/manage" >manage_users</a>{% endif %}
+    </div>
+
+
+    <div classe="disponibilité">
+        <h2>System : {{ infos[0] }}</h2>
+        <h3>OS : {{ infos[1] }}</h3>
+        <p><b>Uptime :</b> {{ infos[2] }}</p>
+        <p><b>nombre de port tcp utilisés :</b> {{ infos[3] }}</p>
+        <p><b>nombre de port udp utilisés  :</b> {{ infos[4] }}</p>
+        <p><b>ports tcp :</b> {{ infos[5] }}</p>
+        <p><b>ports udp : </b>{{ infos[6] }}</p>
+    </div>
+
+
+    <div class="performence">
+        <h1>Monitoring - {{ server.ip }} - le {{ date }}</h1>
+        <p>CPU: <span id="cpuValue">0%</span> | RAM: <span id="ramValue">0%</span></p>
+        <p>Dernière mise à jour: <span id="lastUpdate">---</span></p>
+        
+        <canvas id="statusChart" width="800" height="400"></canvas>
+
+        <script>
+            const ctx = document.getElementById('statusChart').getContext('2d');
+            const chart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: [],
+                    datasets: [
+                        { label: 'CPU', data: [], borderColor: 'blue', fill: false },
+                        { label: 'RAM', data: [], borderColor: 'orange', fill: false },
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    scales: { y: { beginAtZero: true, max: 100 } }
+                }
+            });
+
+            function updateGauges(data) {
+                document.getElementById('cpuValue').textContent = data.cpu + '%';
+                document.getElementById('ramValue').textContent = data.ram + '%';
+                document.getElementById('lastUpdate').textContent = data.time || '---';
+            }
+
+            async function loadHistory() {
+                const response = await fetch('/api/status/{{ server.id }}');
+                const data = await response.json();
+                chart.data.labels = data.times;
+                chart.data.datasets[0].data = data.cpu;
+                chart.data.datasets[1].data = data.ram;
+                chart.update();
+            }
+
+            async function updateRealtime() {
+                const response = await fetch('/api/last_status/{{ server.id }}');
+                const data = await response.json();
+                updateGauges(data);
+
+                const now = new Date().toLocaleTimeString();
+                chart.data.labels.push(now);
+                chart.data.datasets[0].data.push(data.cpu);
+                chart.data.datasets[1].data.push(data.ram);
+
+                if (chart.data.labels.length > 50) {
+                    chart.data.labels.shift();
+                    chart.data.datasets[0].data.shift();
+                    chart.data.datasets[1].data.shift();
+                }
+                chart.update();
+            }
+
+            loadHistory();
+            setInterval(updateRealtime, 3000);
+        </script>
+    </div>
+    
+</body>
+</html>
