@@ -153,24 +153,3 @@ Pour les rôles, saisissez `admin` pour un administrateur. Tout autre rôle donn
 ```
 
 La base SQLite est créée automatiquement dans `instance/supervision.db`.
-
-## Problèmes fréquents
-
-| Problème | Solution |
-|----------|----------|
-| `FileNotFoundError` sur `logs/loggingss.log` | Créez le dossier `logs` et lancez la commande depuis la racine du projet. |
-| CPU et RAM à 0 % | Vérifiez `snmpd`, la communauté, le pare-feu et le test `snmpget`. |
-| Aucune donnée pour un nouvel appareil | Redémarrez l’application. |
-| `TypeError: cannot unpack non-iterable NoneType object` au démarrage | Aucun appareil n’est encore enregistré. Ajoutez-en un, puis redémarrez. |
-
-## Limites connues et sécurité
-
-Ce projet est destiné à l’apprentissage et à un réseau local de confiance. **Ne l’exposez pas sur Internet.**
-
-- L’adresse IP saisie n’est pas validée et passe dans une commande shell : un administrateur peut exécuter des commandes sur la machine.
-- La clé secrète Flask est écrite dans le code.
-- Le mode `debug=True` est activé et l’application écoute sur tout le réseau (`0.0.0.0`).
-- Les mots de passe sont hachés en SHA-256 sans sel.
-- Les formulaires n’ont pas de protection CSRF.
-- La communauté SNMP `public` est utilisée et SNMP v2c n’est pas chiffré.
-- La suppression d’un appareil échoue s’il a déjà un contrôle quotidien.
