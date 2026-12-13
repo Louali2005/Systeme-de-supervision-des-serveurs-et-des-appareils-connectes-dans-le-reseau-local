@@ -138,18 +138,4 @@ Ouvrez ensuite <http://localhost:5000>.
 5. Utilisez les colonnes `Check` et `Status` pour le contrôle quotidien.
 
 Pour les rôles, saisissez `admin` pour un administrateur. Tout autre rôle donne un accès sans droits d’administration.
-
-## Structure du projet
-
-```text
-├── app.py            # Routes Flask et point d'entrée
-├── calculs.py        # Calcul CPU/RAM et threads de supervision
-├── receiver.py       # Commandes SNMP
-├── models.py         # Modèles de la base de données
-├── templates/        # Pages HTML
-├── static/css/       # Feuille de style
-├── logs/             # Journaux
-└── requirements.txt
-```
-
 La base SQLite est créée automatiquement dans `instance/supervision.db`.
