@@ -1,8 +1,6 @@
-# LanSentinel
+# Système de supervision des serveurs et des appareils connectés dans le réseau local
 
-**Système de supervision des serveurs et des appareils connectés au réseau local**
-
-LanSentinel est une application web écrite avec Flask. Elle interroge les machines du réseau local avec le protocole SNMP et affiche leur état dans le navigateur.
+Ce projet est une application web écrite avec Flask. Elle interroge les machines du réseau local avec le protocole SNMP et affiche leur état dans le navigateur.
 
 ## Fonctionnalités
 
@@ -47,8 +45,8 @@ snmpget -V
 ### 2. Cloner le projet
 
 ```bash
-git clone https://github.com/VOTRE-UTILISATEUR/lansentinel.git
-cd lansentinel
+git clone https://github.com/VOTRE-UTILISATEUR/Systeme-de-supervision-des-serveurs-et-des-appareils-connectes-dans-le-reseau-local.git
+cd Systeme-de-supervision-des-serveurs-et-des-appareils-connectes-dans-le-reseau-local
 ```
 
 ### 3. Créer et activer l’environnement virtuel
